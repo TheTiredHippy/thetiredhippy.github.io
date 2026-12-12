@@ -59,11 +59,12 @@
   }
 }
 
-/* SLIGHTLY SMALLER GAME WINDOW ON SHORTER DISPLAYS */
+/* Slightly smaller game window on shorter displays */
 
 @media (min-width: 769px) and (max-height: 900px) {
   .game-placeholder {
     width: min(78vw, 1200px, 100%);
     min-width: 0;
+    max-height: 60vh;
   }
 }
