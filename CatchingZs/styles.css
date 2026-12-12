@@ -51,3 +51,11 @@
 .catching-zs-title {
   margin-top: 0;
 }
+
+/* Slightly smaller game window on shorter displays */
+
+@media (max-height: 900px) {
+  .game-placeholder {
+    width: min(78vw, 1200px, 100%);
+  }
+}
