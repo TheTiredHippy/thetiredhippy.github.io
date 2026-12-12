@@ -218,7 +218,7 @@ label {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 44px 48px;
+  padding: 24px 48px;
   margin-top: 60px;
   border-top: 2px solid var(--teal);
   font-size: 26px;
