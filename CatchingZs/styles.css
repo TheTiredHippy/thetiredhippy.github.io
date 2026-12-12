@@ -61,10 +61,10 @@
 
 /* Slightly smaller game window on shorter displays */
 
-@media (min-width: 769px) and (max-height: 900px) {
+@media (min-width: 769px) and (max-height: 1100px) {
   .game-placeholder {
-    width: min(78vw, 1200px, 100%);
+    width: min(75vw, 1200px, 100%);
     min-width: 0;
-    max-height: 60vh;
+    max-height: 55vh;
   }
 }
