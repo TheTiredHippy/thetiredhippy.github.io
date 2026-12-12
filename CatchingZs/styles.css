@@ -39,9 +39,21 @@
 
 /* HIDE GAME AREA ON SMALL SCREENS */
 
+.mobile-game-message {
+  display: none;
+}
+
 @media (max-width: 768px) {
   .game-placeholder {
     display: none;
+  }
+
+  .mobile-game-message {
+    display: block;
+    padding: 30px 15px;
+    color: var(--teal);
+    font-size: 18px;
+    text-align: center;
   }
 }
 .catching-zs-page {
