@@ -86,7 +86,7 @@ nav a.active {
 /* PAGE CONTENT */
 .container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 80px auto 0 auto;
   padding: 27px;
   flex: 1;
@@ -549,7 +549,7 @@ label {
 
 }
 .about-section {
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 0 auto 40px;
   padding: 0 10px 25px;
   border-bottom: 2px solid var(--brown);
