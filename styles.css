@@ -722,6 +722,6 @@ label {
 }
 #signup-form input[type="text"],
 #signup-form input[type="email"] {
-  width: 350px;
+  width: 500px;
   box-sizing: border-box;
 }
