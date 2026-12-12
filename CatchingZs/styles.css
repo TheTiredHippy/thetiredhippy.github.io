@@ -53,8 +53,8 @@
   .mobile-game-message {
     display: block;
     padding: 30px 15px;
-    color: var(--teal);
-    font-size: 18px;
+    color: white;
+    font-size: 25px;
     text-align: center;
   }
 }
