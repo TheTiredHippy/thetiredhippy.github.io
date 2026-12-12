@@ -720,3 +720,8 @@ label {
 .key-dot.contact {
   background: yellow;
 }
+#signup-form input[type="text"],
+#signup-form input[type="email"] {
+  width: 350px;
+  box-sizing: border-box;
+}
