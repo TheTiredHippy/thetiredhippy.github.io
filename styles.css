@@ -87,7 +87,7 @@ nav a.active {
 .container {
   width: 100%;
   max-width: 1400px;
-  margin: 80px auto 0 auto;
+  margin: 40px auto 0 auto;
   padding: 27px;
   flex: 1;
   box-sizing: border-box;
