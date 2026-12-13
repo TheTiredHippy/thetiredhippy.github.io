@@ -2,6 +2,11 @@ const gameArea = document.querySelector(".game-placeholder");
 const player = document.querySelector(".game-player");
 
 let playerX = 50;
+let playerY = 0;
+
+let velocityY = 0;
+const jumpStrength = 700;
+const gravity = 1800;
 
 const keysPressed = {};
 
