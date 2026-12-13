@@ -3,19 +3,15 @@ const player = document.querySelector(".game-player");
 let playerX = 50;
 const playerSpeed = 2;
 
+const keysPressed = {};
+
 document.addEventListener("keydown", function(event) {
-    if (gameArea.classList.contains("paused")) return;
+  if (gameArea.classList.contains("paused")) return;
+  keysPressed[event.key.toLowerCase()] = true;
+});
 
-if (event.key === "ArrowRight" || event.key.toLowerCase() === "d") {
-  playerX += playerSpeed;
-}
-
-if (event.key === "ArrowLeft" || event.key.toLowerCase() === "a") {
-  playerX -= playerSpeed;
-}
-playerX = Math.max(0, Math.min(100, playerX));
-  player.style.left = playerX + "%";
-
+document.addEventListener("keyup", function(event) {
+  keysPressed[event.key.toLowerCase()] = false;
 });
 const gameArea = document.querySelector(".game-placeholder");
 
