@@ -3,8 +3,7 @@ const player = document.querySelector(".game-player");
 const fallingZ = document.querySelector(".game-z");
 
 let zY = -40;
-let zVelocityY = 0;
-const zGravity = 1000;
+const zFallSpeed = 500;
 
 let playerX = 50;
 let playerY = 0;
@@ -84,8 +83,7 @@ function gameLoop(timestamp) {
   if (!gameArea.classList.contains("paused")) {
     updatePlayer(deltaTime);
 
-    zVelocityY += zGravity * deltaTime;
-    zY += zVelocityY * deltaTime;
+    zY += zFallSpeed * deltaTime;
 
     const groundHeight = 40;
     const zHeight = fallingZ.offsetHeight;
