@@ -38,3 +38,12 @@ document.addEventListener("click", function(event) {
     gameArea.classList.add("paused");
   }
 });
+function gameLoop() {
+  if (!gameArea.classList.contains("paused")) {
+    updatePlayer();
+  }
+
+  requestAnimationFrame(gameLoop);
+}
+
+gameLoop();
