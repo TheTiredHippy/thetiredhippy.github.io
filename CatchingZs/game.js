@@ -21,3 +21,8 @@ const gameArea = document.querySelector(".game-placeholder");
 gameArea.addEventListener("click", function() {
   gameArea.classList.remove("paused");
 });
+document.addEventListener("click", function(event) {
+  if (!gameArea.contains(event.target)) {
+    gameArea.classList.add("paused");
+  }
+});
