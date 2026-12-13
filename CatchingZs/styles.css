@@ -96,3 +96,7 @@
     aspect-ratio: 16 / 9;
   }
 }
+.game-world {
+  position: absolute;
+  inset: 0;
+}
