@@ -1,7 +1,7 @@
 const player = document.querySelector(".game-player");
 
 let playerX = 50;
-const playerSpeed = 1;
+const playerSpeed = 2;
 
 document.addEventListener("keydown", function(event) {
 
