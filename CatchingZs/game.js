@@ -123,8 +123,29 @@ if (zWaiting) {
     zSpawnTimer = zMinSpawnDelay +
       Math.random() * (zMaxSpawnDelay - zMinSpawnDelay);
 
-  } else {
-    fallingZ.style.top = zY + "px";
+} else {
+  fallingZ.style.top = zY + "px";
+
+  const playerRect = player.getBoundingClientRect();
+  const zRect = fallingZ.getBoundingClientRect();
+
+  const caught =
+    playerRect.left < zRect.right &&
+    playerRect.right > zRect.left &&
+    playerRect.top < zRect.bottom &&
+    playerRect.bottom > zRect.top;
+
+  if (caught) {
+    caughtCount++;
+    caughtCounter.textContent = caughtCount;
+
+    fallingZ.style.display = "none";
+    zWaiting = true;
+
+    zSpawnTimer = zMinSpawnDelay +
+      Math.random() * (zMaxSpawnDelay - zMinSpawnDelay);
+  }
+}
   }
 }
   }
