@@ -2,7 +2,6 @@ const gameArea = document.querySelector(".game-placeholder");
 const player = document.querySelector(".game-player");
 
 let playerX = 50;
-const playerSpeed = 0.2;
 
 const keysPressed = {};
 
@@ -14,20 +13,20 @@ document.addEventListener("keydown", function(event) {
 document.addEventListener("keyup", function(event) {
   keysPressed[event.key.toLowerCase()] = false;
 });
-function updatePlayer() {
+
+function updatePlayer(deltaTime) {
+  const movementSpeed = 120;
 
   if (keysPressed["arrowright"] || keysPressed["d"]) {
-    playerX += playerSpeed;
+    playerX += movementSpeed * deltaTime;
   }
 
   if (keysPressed["arrowleft"] || keysPressed["a"]) {
-    playerX -= playerSpeed;
+    playerX -= movementSpeed * deltaTime;
   }
 
   playerX = Math.max(0, Math.min(100, playerX));
-
   player.style.left = playerX + "%";
-
 }
 
 gameArea.addEventListener("click", function() {
