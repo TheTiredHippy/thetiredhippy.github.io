@@ -40,6 +40,16 @@
     height: 150px;
     background: #ba6a34;
 }
+.game-score {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  z-index: 5;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 2px 2px 3px black;
+}
 .game-z {
   position: absolute;
   top: -40px;
