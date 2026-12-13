@@ -83,6 +83,11 @@ function gameLoop(timestamp) {
 
   if (!gameArea.classList.contains("paused")) {
     updatePlayer(deltaTime);
+
+    zVelocityY += zGravity * deltaTime;
+    zY += zVelocityY * deltaTime;
+
+    fallingZ.style.top = zY + "px";
   }
 
   requestAnimationFrame(gameLoop);
