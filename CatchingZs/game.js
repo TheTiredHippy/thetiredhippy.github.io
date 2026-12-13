@@ -15,7 +15,7 @@ document.addEventListener("keyup", function(event) {
 });
 
 function updatePlayer(deltaTime) {
-  const movementSpeed = 120;
+  const movementSpeed = 100;
 
   if (keysPressed["arrowright"] || keysPressed["d"]) {
     playerX += movementSpeed * deltaTime;
