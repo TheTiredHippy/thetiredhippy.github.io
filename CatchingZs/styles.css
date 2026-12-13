@@ -113,4 +113,5 @@
 .game-world {
   position: absolute;
   inset: 0;
+  overflow: hidden;
 }
