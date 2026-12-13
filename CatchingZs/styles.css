@@ -46,6 +46,21 @@
     height: 100px;
     background: #ba6a34;
 }
+.game-pause-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.15);
+  z-index: 10;
+}
+
+.game-pause-overlay h2 {
+  font-size: clamp(24px, 4vw, 56px);
+  color: white;
+  text-shadow: 2px 2px 4px black;
+}
   display: flex;
   align-items: center;
   justify-content: center;
