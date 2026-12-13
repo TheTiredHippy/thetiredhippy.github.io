@@ -5,8 +5,8 @@ let playerX = 50;
 let playerY = 0;
 
 let velocityY = 0;
-const jumpStrength = 1000;
-const gravity = 2500;
+const jumpStrength = 8000;
+const gravity = 3000;
 
 const keysPressed = {};
 
