@@ -1,3 +1,4 @@
+const gameArea = document.querySelector(".game-placeholder");
 const player = document.querySelector(".game-player");
 
 let playerX = 50;
@@ -13,7 +14,21 @@ document.addEventListener("keydown", function(event) {
 document.addEventListener("keyup", function(event) {
   keysPressed[event.key.toLowerCase()] = false;
 });
-const gameArea = document.querySelector(".game-placeholder");
+function updatePlayer() {
+
+  if (keysPressed["arrowright"] || keysPressed["d"]) {
+    playerX += playerSpeed;
+  }
+
+  if (keysPressed["arrowleft"] || keysPressed["a"]) {
+    playerX -= playerSpeed;
+  }
+
+  playerX = Math.max(0, Math.min(100, playerX));
+
+  player.style.left = playerX + "%";
+
+}
 
 gameArea.addEventListener("click", function() {
   gameArea.classList.remove("paused");
