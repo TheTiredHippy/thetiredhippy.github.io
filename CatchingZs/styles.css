@@ -36,8 +36,8 @@
     position: absolute;
     bottom: 40px;
     left: 50%;
-    width: 50px;
-    height: 100px;
+    width: 100px;
+    height: 150px;
     background: #ba6a34;
 }
 .game-pause-overlay {
