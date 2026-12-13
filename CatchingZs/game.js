@@ -36,8 +36,26 @@ function updatePlayer(deltaTime) {
   }
 
   const maxPlayerX = 100 - (player.offsetWidth / gameArea.offsetWidth * 100);
-playerX = Math.max(0, Math.min(maxPlayerX, playerX));
+  playerX = Math.max(0, Math.min(maxPlayerX, playerX));
+
   player.style.left = playerX + "%";
+
+  // Jumping
+  if (keysPressed[" "] && playerY === 0) {
+    velocityY = jumpStrength;
+  }
+
+  // Gravity and vertical movement
+  velocityY -= gravity * deltaTime;
+  playerY += velocityY * deltaTime;
+
+  // Ground collision
+  if (playerY < 0) {
+    playerY = 0;
+    velocityY = 0;
+  }
+
+  player.style.bottom = (40 + playerY) + "px";
 }
 
 gameArea.addEventListener("click", function() {
