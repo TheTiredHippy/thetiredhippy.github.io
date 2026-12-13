@@ -98,56 +98,55 @@ function gameLoop(timestamp) {
   if (!gameArea.classList.contains("paused")) {
     updatePlayer(deltaTime);
 
-if (zWaiting) {
-  zSpawnTimer -= deltaTime;
+    if (zWaiting) {
+      zSpawnTimer -= deltaTime;
 
-  if (zSpawnTimer <= 0) {
-    zY = -fallingZ.offsetHeight;
-    positionZRandomly();
-    fallingZ.style.top = zY + "px";
-    fallingZ.style.display = "block";
-    zWaiting = false;
-  }
+      if (zSpawnTimer <= 0) {
+        zY = -fallingZ.offsetHeight;
+        positionZRandomly();
+        fallingZ.style.top = zY + "px";
+        fallingZ.style.display = "block";
+        zWaiting = false;
+      }
 
-} else {
-  zY += zFallSpeed * deltaTime;
+    } else {
+      zY += zFallSpeed * deltaTime;
 
-  const groundHeight = 40;
-  const zHeight = fallingZ.offsetHeight;
-  const groundTop = gameWorld.offsetHeight - groundHeight;
+      const groundHeight = 40;
+      const zHeight = fallingZ.offsetHeight;
+      const groundTop = gameWorld.offsetHeight - groundHeight;
 
-  if (zY + zHeight >= groundTop) {
-    fallingZ.style.display = "none";
-    zWaiting = true;
+      if (zY + zHeight >= groundTop) {
+        fallingZ.style.display = "none";
+        zWaiting = true;
 
-    zSpawnTimer = zMinSpawnDelay +
-      Math.random() * (zMaxSpawnDelay - zMinSpawnDelay);
+        zSpawnTimer = zMinSpawnDelay +
+          Math.random() * (zMaxSpawnDelay - zMinSpawnDelay);
 
-} else {
-  fallingZ.style.top = zY + "px";
+      } else {
+        fallingZ.style.top = zY + "px";
 
-  const playerRect = player.getBoundingClientRect();
-  const zRect = fallingZ.getBoundingClientRect();
+        const playerRect = player.getBoundingClientRect();
+        const zRect = fallingZ.getBoundingClientRect();
 
-  const caught =
-    playerRect.left < zRect.right &&
-    playerRect.right > zRect.left &&
-    playerRect.top < zRect.bottom &&
-    playerRect.bottom > zRect.top;
+        const caught =
+          playerRect.left < zRect.right &&
+          playerRect.right > zRect.left &&
+          playerRect.top < zRect.bottom &&
+          playerRect.bottom > zRect.top;
 
-  if (caught) {
-    caughtCount++;
-    caughtCounter.textContent = caughtCount;
+        if (caught) {
+          caughtCount++;
+          caughtCounter.textContent = caughtCount;
 
-    fallingZ.style.display = "none";
-    zWaiting = true;
+          fallingZ.style.display = "none";
+          zWaiting = true;
 
-    zSpawnTimer = zMinSpawnDelay +
-      Math.random() * (zMaxSpawnDelay - zMinSpawnDelay);
-  }
-}
-  }
-}
+          zSpawnTimer = zMinSpawnDelay +
+            Math.random() * (zMaxSpawnDelay - zMinSpawnDelay);
+        }
+      }
+    }
   }
 
   requestAnimationFrame(gameLoop);
