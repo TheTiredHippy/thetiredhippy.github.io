@@ -1,9 +1,22 @@
 const gameArea = document.querySelector(".game-placeholder");
 const player = document.querySelector(".game-player");
 const fallingZ = document.querySelector(".game-z");
+const gameWorld = document.querySelector(".game-world");
 
+function positionZRandomly() {
+  const maxX = gameWorld.offsetWidth - fallingZ.offsetWidth;
+  fallingZ.style.left = Math.random() * maxX + "px";
+}
+
+positionZRandomly();
 let zY = -40;
-const zFallSpeed = 550;
+const zFallSpeed = 500;
+
+const zMinSpawnDelay = 1;
+const zMaxSpawnDelay = 3;
+
+let zWaiting = false;
+let zSpawnTimer = 0;
 
 let playerX = 50;
 let playerY = 0;
@@ -83,17 +96,35 @@ function gameLoop(timestamp) {
   if (!gameArea.classList.contains("paused")) {
     updatePlayer(deltaTime);
 
-    zY += zFallSpeed * deltaTime;
+if (zWaiting) {
+  zSpawnTimer -= deltaTime;
 
-    const groundHeight = 40;
-    const zHeight = fallingZ.offsetHeight;
-    const groundTop = gameArea.offsetHeight - groundHeight;
+  if (zSpawnTimer <= 0) {
+    zY = -fallingZ.offsetHeight;
+    positionZRandomly();
+    fallingZ.style.top = zY + "px";
+    fallingZ.style.display = "block";
+    zWaiting = false;
+  }
 
-    if (zY + zHeight >= groundTop) {
-      fallingZ.style.display = "none";
-    } else {
-      fallingZ.style.top = zY + "px";
-    }
+} else {
+  zY += zFallSpeed * deltaTime;
+
+  const groundHeight = 40;
+  const zHeight = fallingZ.offsetHeight;
+  const groundTop = gameWorld.offsetHeight - groundHeight;
+
+  if (zY + zHeight >= groundTop) {
+    fallingZ.style.display = "none";
+    zWaiting = true;
+
+    zSpawnTimer = zMinSpawnDelay +
+      Math.random() * (zMaxSpawnDelay - zMinSpawnDelay);
+
+  } else {
+    fallingZ.style.top = zY + "px";
+  }
+}
   }
 
   requestAnimationFrame(gameLoop);
