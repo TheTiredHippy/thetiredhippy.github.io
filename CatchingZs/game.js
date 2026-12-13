@@ -45,8 +45,9 @@ function updatePlayer(deltaTime) {
 // Jumping
 if (keysPressed[" "] && playerY === 0 && velocityY === 0) {
   velocityY = jumpStrength;
-  keysPressed[" "] = false;
 }
+
+keysPressed[" "] = false;
 
   // Gravity and vertical movement
   velocityY -= gravity * deltaTime;
