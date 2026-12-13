@@ -1,13 +1,9 @@
-
 /* CATCHING ZS PAGE */
-
 .catching-zs-page {
   text-align: center;
   margin-top: 1px;
 }
-
 /* GAME TITLE */
-
 .catching-zs-title {
   color: #5c7c89;
   text-align: center;
@@ -16,9 +12,7 @@
  -webkit-text-stroke: 0px #f2f204;
   font-size: 85px;
 }
-
 /* GAME DISPLAY AREA */
-
 .game-placeholder {
   width: min(85vw, 1400px, 100%);
   min-width: 560px;
@@ -52,10 +46,9 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: rgba(0, 0, 0, 0.15);
+  background: transparent;
   z-index: 10;
 }
-
 .game-pause-overlay h2 {
   font-size: clamp(24px, 4vw, 56px);
   color: white;
@@ -65,23 +58,18 @@
   align-items: center;
   justify-content: center;
 }
-
 .game-placeholder p {
   color: var(--title-teal);
   font-size: 1.2rem;
 }
-
 /* MOBILE MESSAGE */
-
 .mobile-game-message {
   display: none;
 }
-
 @media (max-width: 768px) {
   .game-placeholder {
     display: none;
   }
-
   .mobile-game-message {
     display: block;
     padding: 30px 15px;
@@ -90,9 +78,7 @@
     text-align: center;
   }
 }
-
 /* SHRINK GAME PROPORTIONALLY ON SHORTER DISPLAYS */
-
 @media (min-width: 769px) and (max-height: 1100px) {
   .game-placeholder {
     width: min(75vw, 1200px, 100%);
@@ -103,7 +89,6 @@
   }
 }
 /* EXTRA SMALL DESKTOP DISPLAYS */
-
 @media (min-width: 769px) and (max-height: 800px) {
   .game-placeholder {
     width: min(55vw, 900px, 100%);
