@@ -3,7 +3,7 @@ const player = document.querySelector(".game-player");
 const fallingZ = document.querySelector(".game-z");
 
 let zY = -40;
-const zFallSpeed = 500;
+const zFallSpeed = 550;
 
 let playerX = 50;
 let playerY = 0;
