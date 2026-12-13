@@ -2,7 +2,7 @@ const gameArea = document.querySelector(".game-placeholder");
 const player = document.querySelector(".game-player");
 
 let playerX = 50;
-const playerSpeed = 2;
+const playerSpeed = 0.2;
 
 const keysPressed = {};
 
