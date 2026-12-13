@@ -37,9 +37,14 @@ document.addEventListener("click", function(event) {
     gameArea.classList.add("paused");
   }
 });
-function gameLoop() {
+let lastTime = 0;
+
+function gameLoop(timestamp) {
+  const deltaTime = (timestamp - lastTime) / 1000;
+  lastTime = timestamp;
+
   if (!gameArea.classList.contains("paused")) {
-    updatePlayer();
+    updatePlayer(deltaTime);
   }
 
   requestAnimationFrame(gameLoop);
