@@ -1,5 +1,10 @@
 const gameArea = document.querySelector(".game-placeholder");
 const player = document.querySelector(".game-player");
+const fallingZ = document.querySelector(".game-z");
+
+let zY = 50;
+let zVelocityY = 0;
+const zGravity = 120;
 
 let playerX = 50;
 let playerY = 0;
