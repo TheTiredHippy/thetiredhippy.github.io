@@ -67,10 +67,11 @@ keysPressed[" "] = false;
   player.style.bottom = (40 + playerY) + "px";
 }
 
+gameArea.addEventListener("click", function() {
+  gameArea.classList.remove("paused");
+});
 document.addEventListener("click", function(event) {
-  if (gameArea.contains(event.target)) {
-    gameArea.classList.remove("paused");
-  } else {
+  if (!gameArea.contains(event.target)) {
     gameArea.classList.add("paused");
   }
 });
