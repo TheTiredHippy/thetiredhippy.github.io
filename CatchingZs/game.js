@@ -7,6 +7,11 @@ const keysPressed = {};
 
 document.addEventListener("keydown", function(event) {
   if (gameArea.classList.contains("paused")) return;
+
+  if (event.code === "Space") {
+    event.preventDefault();
+  }
+
   keysPressed[event.key.toLowerCase()] = true;
 });
 
