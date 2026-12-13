@@ -102,7 +102,3 @@ function gameLoop(timestamp) {
 }
 
 gameLoop();
-  requestAnimationFrame(gameLoop);
-}
-
-gameLoop();
