@@ -38,7 +38,14 @@
     height: 40px;
     background: #5c7c89;
 }
-
+  .game-player {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    width: 25px;
+    height: 45px;
+    background: #ba6a34;
+}
   display: flex;
   align-items: center;
   justify-content: center;
