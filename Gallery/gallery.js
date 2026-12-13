@@ -1,7 +1,7 @@
 // GALLERY SETTINGS
 
 const INITIAL_IMAGES =
-  window.innerWidth <= 768 ? 4 : 8;
+  window.innerWidth <= 768 ? 4 : 10;
 
 
 // ==========================
