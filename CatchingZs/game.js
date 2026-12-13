@@ -40,10 +40,11 @@ function updatePlayer(deltaTime) {
 
   player.style.left = playerX + "%";
 
-  // Jumping
-  if (keysPressed[" "] && playerY === 0) {
-    velocityY = jumpStrength;
-  }
+// Jumping
+if (keysPressed[" "] && playerY === 0 && velocityY === 0) {
+  velocityY = jumpStrength;
+  keysPressed[" "] = false;
+}
 
   // Gravity and vertical movement
   velocityY -= gravity * deltaTime;
