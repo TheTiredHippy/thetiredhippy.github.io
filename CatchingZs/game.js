@@ -4,7 +4,7 @@ const fallingZ = document.querySelector(".game-z");
 
 let zY = -40;
 let zVelocityY = 0;
-const zGravity = 2000;
+const zGravity = 1000;
 
 let playerX = 50;
 let playerY = 0;
