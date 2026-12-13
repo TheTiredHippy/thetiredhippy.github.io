@@ -44,7 +44,11 @@ document.addEventListener("keydown", function(event) {
 document.addEventListener("keyup", function(event) {
   keysPressed[event.key.toLowerCase()] = false;
 });
-
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Escape") {
+    gameArea.classList.toggle("paused");
+  }
+});
 function updatePlayer(deltaTime) {
   const movementSpeed = 90;
 
