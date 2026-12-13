@@ -12,7 +12,7 @@ function positionZRandomly() {
 
 positionZRandomly();
 let zY = -40;
-const zFallSpeed = 500;
+const zFallSpeed = 420;
 
 const zMinSpawnDelay = 1;
 const zMaxSpawnDelay = 3;
