@@ -43,7 +43,7 @@
 .game-pause-overlay {
   position: absolute;
   inset: 0;
-  display: flex;
+  display: none;
   justify-content: center;
   align-items: center;
   background: transparent;
