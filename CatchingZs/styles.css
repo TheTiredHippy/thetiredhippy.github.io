@@ -49,6 +49,12 @@
   background: transparent;
   z-index: 10;
 }
+.game-placeholder.paused .game-world {
+  filter: blur(5px);
+}
+.game-placeholder.paused .game-pause-overlay {
+  display: flex;
+}
 .game-pause-overlay h2 {
   font-size: clamp(24px, 4vw, 56px);
   color: white;
