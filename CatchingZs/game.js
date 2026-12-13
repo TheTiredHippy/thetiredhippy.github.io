@@ -2,7 +2,7 @@ const gameArea = document.querySelector(".game-placeholder");
 const player = document.querySelector(".game-player");
 const fallingZ = document.querySelector(".game-z");
 
-let zY = 50;
+let zY = -40;
 let zVelocityY = 0;
 const zGravity = 120;
 
