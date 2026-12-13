@@ -84,11 +84,18 @@ function gameLoop(timestamp) {
   if (!gameArea.classList.contains("paused")) {
     updatePlayer(deltaTime);
 
-    zVelocityY += zGravity * deltaTime;
-    zY += zVelocityY * deltaTime;
+zVelocityY += zGravity * deltaTime;
+zY += zVelocityY * deltaTime;
 
-    fallingZ.style.top = zY + "px";
-  }
+const groundHeight = 40;
+const zHeight = fallingZ.offsetHeight;
+const groundTop = gameArea.offsetHeight - groundHeight;
+
+if (zY + zHeight >= groundTop) {
+  fallingZ.style.display = "none";
+} else {
+  fallingZ.style.top = zY + "px";
+}
 
   requestAnimationFrame(gameLoop);
 }
