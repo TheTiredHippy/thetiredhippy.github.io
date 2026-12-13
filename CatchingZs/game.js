@@ -4,6 +4,7 @@ let playerX = 50;
 const playerSpeed = 2;
 
 document.addEventListener("keydown", function(event) {
+    if (gameArea.classList.contains("paused")) return;
 
 if (event.key === "ArrowRight" || event.key.toLowerCase() === "d") {
   playerX += playerSpeed;
