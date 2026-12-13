@@ -25,7 +25,8 @@ function updatePlayer(deltaTime) {
     playerX -= movementSpeed * deltaTime;
   }
 
-  playerX = Math.max(0, Math.min(100, playerX));
+  const maxPlayerX = 100 - (player.offsetWidth / gameArea.offsetWidth * 100);
+playerX = Math.max(0, Math.min(maxPlayerX, playerX));
   player.style.left = playerX + "%";
 }
 
