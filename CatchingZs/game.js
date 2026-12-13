@@ -13,7 +13,7 @@ if (event.key === "ArrowRight" || event.key.toLowerCase() === "d") {
 if (event.key === "ArrowLeft" || event.key.toLowerCase() === "a") {
   playerX -= playerSpeed;
 }
-
+playerX = Math.max(0, Math.min(100, playerX));
   player.style.left = playerX + "%";
 
 });
