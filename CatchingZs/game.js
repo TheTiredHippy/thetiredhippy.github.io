@@ -16,3 +16,8 @@ if (event.key === "ArrowLeft" || event.key.toLowerCase() === "a") {
   player.style.left = playerX + "%";
 
 });
+const gameArea = document.querySelector(".game-placeholder");
+
+gameArea.addEventListener("click", function() {
+  gameArea.classList.remove("paused");
+});
