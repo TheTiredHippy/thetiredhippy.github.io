@@ -20,15 +20,15 @@ positionZRandomly();
 let zY = -40;
 const zFallSpeed = 420;
 
-const zMinSpawnDelay = 1;
-const zMaxSpawnDelay = 3;
+const zMinSpawnDelay = 2;
+const zMaxSpawnDelay = 4;
 
 // ZZZ-Token settings
 let tokenY = -50;
 const tokenFallSpeed = 450;
 
-const tokenMinSpawnDelay = 6;
-const tokenMaxSpawnDelay = 10;
+const tokenMinSpawnDelay = 20;
+const tokenMaxSpawnDelay = 30;
 
 let tokenWaiting = true;
 let tokenSpawnTimer = tokenMinSpawnDelay +
