@@ -7,14 +7,14 @@ let caughtCount = 0;
 const gameWorld = document.querySelector(".game-world");
 
 function positionZRandomly() {
-  const maxX = gameArea.clientWidth - fallingZ.offsetWidth;
+  const maxX = gameWorld.clientWidth - fallingZ.offsetWidth;
   const randomX = Math.random() * Math.max(0, maxX);
 
   fallingZ.style.left = randomX + "px";
 }
 
 function positionTokenRandomly() {
-  const maxX = gameArea.clientWidth - fallingToken.offsetWidth;
+  const maxX = gameWorld.clientWidth - fallingToken.offsetWidth;
   const randomX = Math.random() * Math.max(0, maxX);
 
   fallingToken.style.left = randomX + "px";
