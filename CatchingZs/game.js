@@ -31,7 +31,8 @@ const tokenMinSpawnDelay = 6;
 const tokenMaxSpawnDelay = 10;
 
 let tokenWaiting = true;
-let tokenSpawnTimer = 0;
+let tokenSpawnTimer = tokenMinSpawnDelay +
+  Math.random() * (tokenMaxSpawnDelay - tokenMinSpawnDelay);
 
 let zWaiting = false;
 let zSpawnTimer = 0;
@@ -168,7 +169,32 @@ function gameLoop(timestamp) {
       }
     }
   }
+    // ZZZ-Token spawning and movement
+    if (tokenWaiting) {
+      tokenSpawnTimer -= deltaTime;
 
+      if (tokenSpawnTimer <= 0) {
+        tokenY = -fallingToken.offsetHeight;
+        positionTokenRandomly();
+        fallingToken.style.top = tokenY + "px";
+        fallingToken.style.display = "block";
+        tokenWaiting = false;
+      }
+    } else {
+      tokenY += tokenFallSpeed * deltaTime;
+
+      const tokenGroundTop = gameWorld.offsetHeight - 40;
+
+      if (tokenY + fallingToken.offsetHeight >= tokenGroundTop) {
+        fallingToken.style.display = "none";
+        tokenWaiting = true;
+
+        tokenSpawnTimer = tokenMinSpawnDelay +
+          Math.random() * (tokenMaxSpawnDelay - tokenMinSpawnDelay);
+      } else {
+        fallingToken.style.top = tokenY + "px";
+      }
+    }
   requestAnimationFrame(gameLoop);
 }
 
