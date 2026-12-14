@@ -58,6 +58,15 @@
   height: 40px;
   background: #f2f204;
 }
+.game-zzz-token {
+  width: 50px;
+  height: 50px;
+  background-image: url("Asset/ZZZ Token.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+}
 .game-pause-overlay {
   position: absolute;
   inset: 0;
