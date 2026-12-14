@@ -2,6 +2,7 @@ const gameArea = document.querySelector(".game-placeholder");
 const player = document.querySelector(".game-player");
 const fallingZ = document.querySelector(".game-z");
 const caughtCounter = document.querySelector("#caught-count");
+const fallingToken = document.querySelector(".game-zzz-token");
 let caughtCount = 0;
 const gameWorld = document.querySelector(".game-world");
 
