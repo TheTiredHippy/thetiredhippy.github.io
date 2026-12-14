@@ -198,6 +198,8 @@ lastTime = timestamp;
         fallingToken.style.top = tokenY + "px";
       }
     }
+  }
+
   requestAnimationFrame(gameLoop);
 }
 
