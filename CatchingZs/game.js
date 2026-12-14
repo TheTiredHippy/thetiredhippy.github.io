@@ -11,6 +11,11 @@ function positionZRandomly() {
   fallingZ.style.left = Math.random() * maxX + "px";
 }
 
+function positionTokenRandomly() {
+  const maxX = gameWorld.offsetWidth - fallingToken.offsetWidth;
+  fallingToken.style.left = Math.random() * maxX + "px";
+}
+
 positionZRandomly();
 let zY = -40;
 const zFallSpeed = 420;
