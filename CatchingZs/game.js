@@ -7,8 +7,10 @@ let caughtCount = 0;
 const gameWorld = document.querySelector(".game-world");
 
 function positionZRandomly() {
-  const maxX = gameWorld.offsetWidth - fallingZ.offsetWidth;
-  fallingZ.style.left = Math.random() * maxX + "px";
+  const maxX = gameWorld.clientWidth - fallingZ.offsetWidth;
+  const randomX = Math.random() * Math.max(0, maxX);
+
+  fallingZ.style.left = randomX + "px";
 }
 
 function positionTokenRandomly() {
