@@ -171,7 +171,7 @@ function gameLoop(timestamp) {
         }
       }
     }
-  }
+
     // ZZZ-Token spawning and movement
     if (tokenWaiting) {
       tokenSpawnTimer -= deltaTime;
