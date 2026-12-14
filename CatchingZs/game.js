@@ -191,11 +191,30 @@ lastTime = timestamp;
       if (tokenY + fallingToken.offsetHeight >= tokenGroundTop) {
         fallingToken.style.display = "none";
         tokenWaiting = true;
-
-        tokenSpawnTimer = tokenMinSpawnDelay +
-          Math.random() * (tokenMaxSpawnDelay - tokenMinSpawnDelay);
       } else {
         fallingToken.style.top = tokenY + "px";
+
+        const playerRect = player.getBoundingClientRect();
+        const tokenRect = fallingToken.getBoundingClientRect();
+
+        const collected =
+          playerRect.left < tokenRect.right &&
+          playerRect.right > tokenRect.left &&
+          playerRect.top < tokenRect.bottom &&
+          playerRect.bottom > tokenRect.top;
+
+        if (collected) {
+          caughtCount += 10;
+          caughtCounter.textContent = caughtCount;
+
+          fallingToken.style.display = "none";
+          tokenWaiting = true;
+        }
+      }
+
+      if (tokenWaiting) {
+        tokenSpawnTimer = tokenMinSpawnDelay +
+          Math.random() * (tokenMaxSpawnDelay - tokenMinSpawnDelay);
       }
     }
   }
