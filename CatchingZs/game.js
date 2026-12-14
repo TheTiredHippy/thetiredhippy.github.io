@@ -28,7 +28,7 @@ const zMaxSpawnDelay = 4;
 
 // ZZZ-Token settings
 let tokenY = -50;
-const tokenFallSpeed = 450;
+const tokenFallSpeed = 500;
 
 const tokenMinSpawnDelay = 20;
 const tokenMaxSpawnDelay = 30;
