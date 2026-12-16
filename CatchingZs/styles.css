@@ -12,10 +12,11 @@
  -webkit-text-stroke: 0px #f2f204;
   font-size: 85px;
 }
+
 /* GAME DISPLAY AREA */
 .game-placeholder {
-  width: min(85vw, 100%);
-  min-width: 560px;
+  width: min(85vw, 85vh * 16 / 9);
+  min-width: 0;
   aspect-ratio: 16 / 9;
   box-sizing: border-box;
   margin: 0 auto;
@@ -23,7 +24,8 @@
   border: 2px solid #000000;
   border-radius: 12px;
   background: #00b2b2;
-}  
+}
+
   .game-ground {
     position: absolute;
     bottom: 0;
