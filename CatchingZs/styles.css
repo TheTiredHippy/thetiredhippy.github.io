@@ -14,7 +14,7 @@
 }
 /* GAME DISPLAY AREA */
 .game-placeholder {
-  width: min(85vw, 1400px, 100%);
+  width: min(85vw, 100%);
   min-width: 560px;
   aspect-ratio: 16 / 9;
   box-sizing: border-box;
