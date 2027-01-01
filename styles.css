@@ -43,12 +43,6 @@ header {
   padding: 5px 40px;
 }
 
-/* LEFT + RIGHT IMAGES (logo + seal) */
-.sideimg {
-  width: 120px;
-  height: auto;
-}
-
 /* CENTER BANNER */
 .banner {
   width: 800px;
